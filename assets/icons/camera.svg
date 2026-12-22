@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#007595">
+  <!-- body with a lens-shaped hole -->
+  <path
+    fill-rule="evenodd"
+    d="M8.5 3h7l1.5 2.5h3.5A2.5 2.5 0 0 1 23 8v10.5a2.5 2.5 0 0 1-2.5 2.5h-17A2.5 2.5 0 0 1 1 18.5V8a2.5 2.5 0 0 1 2.5-2.5H7zM12 9a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"
+  />
+  <!-- lens -->
+  <circle cx="12" cy="13" r="2.5" />
+</svg>

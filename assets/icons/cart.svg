@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#ffffff">
+  <!-- handle -->
+  <path d="M1 3a1 1 0 0 1 1-1h2.2a1.5 1.5 0 0 1 1.46 1.15L6 4.5H5.6L4 4H2a1 1 0 0 1-1-1z" />
+  <!-- basket -->
+  <path d="M5.2 5h16.3a1 1 0 0 1 .97 1.24l-1.8 7.2A2 2 0 0 1 18.73 15H8.4z" />
+  <!-- base rail -->
+  <path d="M7.6 15h11.9a1 1 0 0 1 0 2H8a1.5 1.5 0 0 1-1.46-1.15L4 4h2z" />
+  <!-- wheels -->
+  <circle cx="9" cy="20" r="2" />
+  <circle cx="18" cy="20" r="2" />
+</svg>

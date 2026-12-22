@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#c70036">
+  <!-- dial with four tick holes -->
+  <path
+    fill-rule="evenodd"
+    d="M12 2a11 11 0 0 1 11 11 10.9 10.9 0 0 1-2.2 6.6 1 1 0 0 1-.8.4H4a1 1 0 0 1-.8-.4A10.9 10.9 0 0 1 1 13 11 11 0 0 1 12 2zm0 2a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM5.6 6.6a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM4 12a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm16 0a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"
+  />
+  <!-- needle pointing to high speed -->
+  <path d="M10.6 14.6l6-7a.8.8 0 0 1 1.2 1l-4.9 7.7a2 2 0 1 1-2.3-1.7z" fill="#ffffff" />
+</svg>
